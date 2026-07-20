@@ -1,0 +1,19 @@
+=== INTEGRAÇÕES ATIVAS — PLATAFORMA LEAPY ===
+
+1. INTEGRAÇÃO COM SLACK
+A Leapy oferece integração nativa com o Slack para notificações em tempo real. O cliente pode configurar alertas de novos chamados, atualizações de status e relatórios diários diretamente em canais específicos do Slack. Para ativar: Painel > Configurações > Integrações > Slack > Conectar Workspace.
+
+2. INTEGRAÇÃO COM WHATSAPP (VIA API OFICIAL META)
+A integração com WhatsApp permite envio de mensagens automáticas de boas-vindas, confirmações de agendamento e pesquisas de satisfação (NPS). O cliente precisa possuir uma conta verificada no WhatsApp Business API (Meta). Configuração: Painel > Integrações > WhatsApp > Inserir Token de Acesso.
+
+3. INTEGRAÇÃO COM GOOGLE CALENDAR
+Permite sincronizar agendamentos da plataforma Leapy com o Google Calendar dos atendentes. Reuniões e follow-ups são criados automaticamente. Ativação: Painel > Integrações > Google Calendar > Autorizar Conta Google.
+
+4. INTEGRAÇÃO COM HUBSPOT CRM
+Dados de clientes e histórico de interações podem ser sincronizados bidirecionalmente com o HubSpot CRM. Novos contatos criados na Leapy são automaticamente espelhados no HubSpot. Configuração: Painel > Integrações > HubSpot > Conectar via OAuth 2.0.
+
+5. WEBHOOKS PERSONALIZADOS
+Para integrações customizadas, a Leapy disponibiliza webhooks configuráveis que disparam eventos HTTP POST para URLs externas. Eventos suportados: novo_chamado, chamado_fechado, nps_recebido, pagamento_confirmado. Documentação técnica: https://docs.leapy.com.br/api/webhooks
+
+6. LIMITES E SUPORTE
+Cada plano possui um limite de integrações ativas simultâneas: Básico (2), Profissional (5), Enterprise (ilimitado). Para suporte técnico em integrações: integracoes@leapy.com.br.

@@ -1,0 +1,19 @@
+=== POLÍTICA DE ALTERAÇÃO DE CADASTRO — LEAPY ===
+
+1. DADOS PESSOAIS
+O cliente pode alterar nome, telefone e endereço diretamente pelo painel do usuário, na seção "Minha Conta > Dados Pessoais". As alterações entram em vigor imediatamente.
+
+2. ALTERAÇÃO DE E-MAIL
+A troca de e-mail principal requer confirmação dupla: um código é enviado ao e-mail antigo e outro ao novo e-mail. O prazo máximo para conclusão deste processo é de 24 horas. Caso o código expire, será necessário iniciar uma nova solicitação.
+
+3. ALTERAÇÃO DE CPF OU CNPJ
+Alterações de CPF ou CNPJ não podem ser realizadas pelo painel e exigem envio de documentação comprobatória para cadastro@leapy.com.br. O prazo de análise é de até 3 dias úteis.
+
+4. TROCA DE TITULARIDADE
+A transferência de titularidade da conta para outro responsável requer aprovação do setor jurídico e pode levar até 5 dias úteis. Ambos os titulares (atual e novo) devem assinar digitalmente o termo de transferência disponível no painel.
+
+5. DADOS DE PAGAMENTO
+A atualização de cartão de crédito, dados bancários ou chave Pix pode ser feita a qualquer momento pelo painel, em "Minha Conta > Pagamento". A alteração é efetivada no próximo ciclo de cobrança.
+
+6. HISTÓRICO DE ALTERAÇÕES
+Todas as alterações cadastrais ficam registradas no log de auditoria acessível ao time de CS pelo painel administrativo, com data, hora e IP de origem.
